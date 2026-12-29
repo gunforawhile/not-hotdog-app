@@ -3,7 +3,7 @@ A fun and beginner‑friendly machine learning project that uses a **Hugging Fac
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![API](https://img.shields.io/badge/API-HuggingFace-yellow?logo=huggingface)
-![Status](https://img.shields.io/badge/Status-Active-success)
+![Status](https://img.shields.io/badge/Status-Deprecated-red)
 
 ---
 
@@ -106,6 +106,12 @@ The workflow is simple:
 4. Check if the predicted label contains “hotdog”
 
 5. Display the result
+
+---
+
+## 🤖 Project Tutorial
+
+This project is from Codedex by **andrew vanbeek** at https://www.codedex.io/projects/detect-hotdog-with-hugging-face
 
 ---
 
